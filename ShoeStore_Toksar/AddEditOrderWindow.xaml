@@ -1,0 +1,33 @@
+﻿<Window x:Class="ShoeStore_Toksar.AddEditOrderWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Добавить заказ" Width="610" Height="570" WindowStartupLocation="CenterOwner"
+ Background="White" FontFamily="{StaticResource MainFont}" FontSize="16">
+ <DockPanel Margin="15">
+  <TextBlock DockPanel.Dock="Top" Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}" Background="{StaticResource AdditionalBackground}" Padding="12" FontSize="22" FontWeight="Bold"/>
+  <Button DockPanel.Dock="Bottom" Content="Сохранить заказ" Background="{StaticResource AccentColor}" Click="Save" Padding="15,7" HorizontalAlignment="Center"/>
+  <ScrollViewer VerticalScrollBarVisibility="Auto">
+   <StackPanel>
+    <TextBlock Text="Клиент" Margin="0,6,0,2"/>
+    <ComboBox DisplayMemberPath="FullName" SelectedValuePath="UserID" Name="Client"/>
+    <TextBlock Text="Статус заказа" Margin="0,6,0,2"/>
+    <ComboBox DisplayMemberPath="StatusName" SelectedValuePath="StatusID" Name="Status"/>
+    <TextBlock Text="Адрес пункта выдачи" Margin="0,6,0,2"/>
+    <ComboBox DisplayMemberPath="Address" SelectedValuePath="PointID" Name="Point"/>
+    <TextBlock Text="Дата заказа" Margin="0,6,0,2"/>
+    <DatePicker Name="Start"/>
+    <TextBlock Text="Дата выдачи" Margin="0,6,0,2"/>
+    <DatePicker Name="End"/>
+    <TextBlock Text="Код получения" Margin="0,6,0,2"/>
+    <TextBox Name="Code"/>
+    <TextBlock Text="Состав заказа" Margin="0,8,0,2"/>
+    <DockPanel>
+     <Button DockPanel.Dock="Right" Content="Вставить артикул" Click="Insert" Padding="10,2"/>
+     <ComboBox Name="Product" DisplayMemberPath="Label" SelectedValuePath="SKU"/>
+    </DockPanel>
+    <TextBlock Text="Каждый товар с новой строки. После артикула через запятую укажите количество." FontSize="14" TextWrapping="Wrap"/>
+    <TextBox Name="Lines" AcceptsReturn="True" Height="70" VerticalScrollBarVisibility="Auto"/>
+   </StackPanel>
+  </ScrollViewer>
+ </DockPanel>
+</Window>

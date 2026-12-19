@@ -1,0 +1,14 @@
+﻿<Application x:Class="ShoeStore_Toksar.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:ShoeStore_Toksar"
+             StartupUri="AuthorizationWindow.xaml">
+    <Application.Resources>
+        <FontFamily x:Key="MainFont">Times New Roman</FontFamily>
+        <SolidColorBrush x:Key="MainBackground" Color="#FFFFFF"/>
+        <SolidColorBrush x:Key="AdditionalBackground" Color="#7FFF00"/>
+        <SolidColorBrush x:Key="AccentColor" Color="#00FA9A"/>
+        <SolidColorBrush x:Key="BigDiscountBackground" Color="#2E8B57"/>
+        <SolidColorBrush x:Key="OutOfStockBackground" Color="#87CEEB"/>
+    </Application.Resources>
+</Application>
